@@ -7,11 +7,12 @@ native vibrations through a Kotlin platform channel.
 
 ## Screenshots
 
-| Gameplay | Game over |
-| --- | --- |
-| _screenshot coming soon_ | _screenshot coming soon_ |
-
-<!-- Put images in docs/ and reference them: ![Gameplay](docs/gameplay.png) -->
+<p align="center">
+  <img src="docs/gameplay.jpeg" alt="Gameplay" width="280" />
+  &nbsp;&nbsp;
+  <img src="docs/game-over.jpeg" alt="Game over screen" width="280" />
+</p>
+<p align="center"><em>Gameplay &nbsp;·&nbsp; Game over</em></p>
 
 ## Running it
 
