@@ -13,10 +13,9 @@ class GameCubit extends Cubit<GameState> {
   GameCubit({
     required GameEngine engine,
     required ScoreStorage storage,
-    required HapticsService haptics,
+    required this._haptics,
   }) : _engine = engine,
        _storage = storage,
-       _haptics = haptics,
        super(GameState(tiles: engine.newGame(), bestScore: storage.bestScore));
 
   final GameEngine _engine;

@@ -57,8 +57,8 @@ class GameEngine {
       // Collect this line's tiles in travel order: the tile closest to the
       // wall we slide toward comes first.
       final lineTiles = <Tile>[
-        for (var i = 0; i < size; i++)
-          if (_at(grid, line, i, direction) case final tile?) tile,
+        // `?` skips empty (null) cells.
+        for (var i = 0; i < size; i++) ?_at(grid, line, i, direction),
       ];
 
       final placed = <Tile>[];
